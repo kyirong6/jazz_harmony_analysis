@@ -1,0 +1,73 @@
+════════════════════════════════════════════════════════════
+ii-V-I INSTANCE CENSUS
+════════════════════════════════════════════════════════════
+
+Total instances: 2576
+Unique solos: 247
+Unique performers: 68
+
+── By Style ──
+  POSTBOP             :   745 ( 28.9%)
+  HARDBOP             :   676 ( 26.2%)
+  COOL                :   504 ( 19.6%)
+  BEBOP               :   342 ( 13.3%)
+  SWING               :   279 ( 10.8%)
+  TRADITIONAL         :    29 (  1.1%)
+  FUSION              :     1 (  0.0%)
+
+── By Mode ──
+  major               :  2007 ( 77.9%)
+  minor               :   569 ( 22.1%)
+
+── By Instrument ──
+  ts                  :  1035 ( 40.2%)
+  tp                  :   520 ( 20.2%)
+  as                  :   460 ( 17.9%)
+  bs                  :   138 (  5.4%)
+  ss                  :   113 (  4.4%)
+  tb                  :   105 (  4.1%)
+  vib                 :    65 (  2.5%)
+  g                   :    42 (  1.6%)
+  cl                  :    40 (  1.6%)
+  cor                 :    18 (  0.7%)
+  p                   :    14 (  0.5%)
+  bcl                 :    13 (  0.5%)
+  ts-c                :    13 (  0.5%)
+
+── By Tempo Class ──
+  UP                  :  1492 ( 57.9%)
+  MEDIUM UP           :   402 ( 15.6%)
+  MEDIUM              :   380 ( 14.8%)
+  SLOW                :   188 (  7.3%)
+  MEDIUM SLOW         :   114 (  4.4%)
+
+── Top 15 Performers ──
+  John Coltrane            :   183
+  Joe Lovano               :   127
+  Charlie Parker           :   124
+  Gerry Mulligan           :   107
+  Sonny Rollins            :   106
+  Lee Konitz               :    97
+  Clifford Brown           :    93
+  David Liebman            :    92
+  Michael Brecker          :    87
+  Paul Desmond             :    84
+  Miles Davis              :    77
+  J.J. Johnson             :    61
+  Branford Marsalis        :    59
+  Wynton Marsalis          :    58
+  Steve Lacy               :    56
+
+── Key Centers ──
+  Bb   :   479 ( 18.6%)
+  F    :   401 ( 15.6%)
+  Eb   :   382 ( 14.8%)
+  C    :   342 ( 13.3%)
+  G    :   268 ( 10.4%)
+  Ab   :   220 (  8.5%)
+  D    :   179 (  6.9%)
+  Db   :   121 (  4.7%)
+  B    :    66 (  2.6%)
+  A    :    57 (  2.2%)
+  F#   :    32 (  1.2%)
+  E    :    29 (  1.1%)
